@@ -10,7 +10,7 @@ description: Estamos formando deportistas o simplemente buscando resultados? En
   especialmente necesaria en el fútbol base, donde antes que futbolistas estamos
   formando personas.
 author: Cheito Díaz
-image: /uploads/equilibrio-entre-ganar-y-formar.png
+image: /uploads/sinsdfg-título.png
 ---
 El deporte siempre ha estado asociado a valores como el esfuerzo, la superación, la disciplina, el compromiso y el trabajo en equipo. Sin embargo, a medida que el deporte ha evolucionado hacia estructuras cada vez más profesionalizadas, competitivas y condicionadas por intereses económicos, cabe plantearse una pregunta incómoda: ¿estamos poniendo el desarrollo de las personas por encima de los resultados o hemos terminado convirtiendo los resultados en el principal objetivo de todo el sistema deportivo?
 
@@ -49,6 +49,8 @@ Aquí aparece una contradicción importante: el fútbol necesita que sus mejores
 ¿Tiene sentido ampliar continuamente las competiciones si no se garantiza que los deportistas dispongan de los periodos necesarios para recuperarse?
 
 El rendimiento no puede entenderse exclusivamente desde la capacidad de competir más veces. También depende de la recuperación, la preparación y la posibilidad de desarrollar una carrera deportiva sostenible.
+
+![](/uploads/equilibrio-entre-ganar-y-formar.png)
 
 #### **La presión por el rendimiento llega al fútbol base**
 
